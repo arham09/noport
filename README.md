@@ -4,19 +4,10 @@ A local dev reverse proxy that maps `<name>.localhost` subdomains to local ports
 
 ## Installation
 
-### From source
-
-```bash
-go install github.com/arham09/noport/cmd/noport@latest
-```
-
-### Build locally
-
 ```bash
 git clone https://github.com/arham09/noport.git
 cd noport
-make build
-# Binary: ./noport
+make install   # builds to bin/ and copies to /usr/local/bin
 ```
 
 ## Quick Start
